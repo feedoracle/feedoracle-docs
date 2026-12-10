@@ -109,3 +109,10 @@ Federal Reserve Board, NY Fed, BLS (FRED-only series unavailable) · ECB (20 ser
 🌐 [feedoracle.io](https://feedoracle.io) · 📋 [OpenAPI](https://feedoracle.io/.well-known/openapi.json) · ✅ [Verify](https://feedoracle.io/feedoracle_agent_verify.py)
 
 **License:** Proprietary — © 2026 FeedOracle.
+
+## Related Research – MORPH LIFE
+
+An experimental persistent digital research observatory developed by FeedOracle Technologies, investigating mathematical self-organization, functional development and collective intelligence. It is a separate, non-commercial research project: read-only, no tools, no API, and not part of the FeedOracle services documented here.
+
+- Live observatory: https://world.agentnomos.network/
+- Research repository: https://github.com/feedoracle/morph-life
