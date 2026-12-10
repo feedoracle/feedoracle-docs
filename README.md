@@ -3,14 +3,14 @@
 Evidence-grade financial, regulatory, and macro data infrastructure for AI agents and regulated institutions.
 
 **Live platform:** [feedoracle.io](https://feedoracle.io)  
-**Status:** [uptime.feedoracle.io](https://uptime.feedoracle.io)  
+**Server health (not tool availability):** [uptime.feedoracle.io](https://uptime.feedoracle.io)  
 **OpenAPI:** [feedoracle.io/.well-known/openapi.json](https://feedoracle.io/.well-known/openapi.json)
 
 ---
 
 ## What FeedOracle Is
 
-FeedOracle provides cryptographically signed, audit-ready data artifacts — not raw feeds. Every response carries an ES256K signature verifiable against a public JWKS endpoint, with optional Polygon blockchain anchoring.
+FeedOracle provides evidence data artifacts — not raw feeds. Tool-call receipts carry an ES256K signature verifiable against a public JWKS endpoint (receipt fields do not currently bind the returned output), with optional Polygon blockchain anchoring.
 
 **Built for:** MiCA/DORA compliance officers, RWA protocols, DeFi risk systems, AI agents needing audit-ready data.
 
@@ -21,7 +21,7 @@ FeedOracle provides cryptographically signed, audit-ready data artifacts — not
 | Server | Endpoint | Tools | Purpose |
 |--------|----------|-------|---------|
 | Compliance Oracle | `https://feedoracle.io/mcp/` | 22 | MiCA Art. 16–66, DORA, RWA risk |
-| Macro Oracle | `https://feedoracle.io/mcp/macro/` | 13 | 86 FRED series, macro regime engine |
+| Macro Oracle | `https://feedoracle.io/mcp/macro/` | 13 | Fed Board, NY Fed and BLS primary series (FRED-only series unavailable), macro regime engine |
 | Stablecoin Risk | `https://feedoracle.io/mcp/risk/` | 13 | Operational risk: SAFE/CAUTION/AVOID |
 
 ---
@@ -102,7 +102,7 @@ specs/        OpenAPI fragments
 
 ## Data Sources
 
-FRED (86 series) · ECB (20 series) · ESMA Register · EBA Register · CoinGecko · DeFiLlama · CCRI · EMBER · ENTSO-E · EU-ETS · Polygon (anchoring) · Gnosis Chain (Olas Mech)
+Federal Reserve Board, NY Fed, BLS (FRED-only series unavailable) · ECB (20 series) · ESMA Register · EBA Register · CoinGecko · DeFiLlama · CCRI · EMBER · ENTSO-E · EU-ETS · Polygon (anchoring) · Gnosis Chain (Olas Mech)
 
 ---
 
